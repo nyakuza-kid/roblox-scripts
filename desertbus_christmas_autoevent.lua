@@ -1,3 +1,5 @@
+--2026 Update: The cost to buy all accesories is still 640 and the script works as normal because they just reused the same stuff as previous year...
+
 _G.jedalfarm = true -- Switch to false if you want to stop the script
 
 --[[
